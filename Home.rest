@@ -1,0 +1,6 @@
+###########################
+Welcome to the skelpy wiki!
+###########################
+
+**Todo:**
+    * Adapt OSI license naming rules(LicenseMaker, LicenseChanger and related templates)
